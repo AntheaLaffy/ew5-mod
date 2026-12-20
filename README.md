@@ -1,5 +1,7 @@
 # ew5-mod —— 欧陆战争5：帝国 2.6.16 逆向改造
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ```
 ew5-mod/
 ├── build/                     成品 APK（唯一交付物）
@@ -76,3 +78,7 @@ frida -U -p $(adb shell pidof com.easytech.ew5 | tr -d '\r') \
 3. 内购若运营侧做订单二次校验，物品可能不落库；纯本地发放的道具不受影响。
 
 详见 [docs/README_逆向记录.md](docs/README_逆向记录.md)。
+
+## 许可证
+
+本仓库中的原创补丁、脚本与文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 许可，详见 [LICENSE](LICENSE)。
